@@ -16,9 +16,9 @@ const fadeUpVariants = {
 
 const events = [
   {
-    title: 'Akad Nikah',
+    title: 'Akad Nikah & Resepsi',
     date: 'Jumat, 29 Mei 2026',
-    time: '09:00 WIB',
+    time: '09:00 WIB - Selesai',
     location: 'Kediaman Mempelai Putri',
     address: 'Jl. Pattimura V Perumahan PGRI Blok D No. 54 Jombang',
     mapLink: 'https://maps.app.goo.gl/gukaXPfVKQsPnfh66',
@@ -26,7 +26,7 @@ const events = [
   {
     title: 'Unduh Mantu',
     date: 'Sabtu, 30 Mei 2026',
-    time: 'Jam Bebas',
+    time: '09:00 WIB - Selesai',
     location: 'Kediaman Mempelai Pria',
     address: 'Dsn.Brejel Lor RT.01 RW.10, Ds.Pucuk, Kec.Dawarblandong, Mojokerto',
     mapLink: 'https://maps.app.goo.gl/vUr8wscZdFSNCSy28',
